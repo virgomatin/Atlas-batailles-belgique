@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atlas des batailles de Belgique et d'Europe</title>
+<title>Atlas des batailles</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
 :root{--ink:#15212b;--paper:#f5f0e5;--wine:#7a1f2b;--line:#d8cfbf;--accent:#b28a3a}*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper)}header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;border-bottom:1px solid var(--line);background:#fbf8f1;position:relative;z-index:1000}.brand h1{font-family:Georgia,serif;font-size:22px;margin:0;color:var(--wine);letter-spacing:.2px}.brand p{font-size:12px;margin:3px 0 0;color:#56616b}.header-count{font-size:13px;background:#efe5d1;padding:8px 10px;border-radius:16px}main{display:grid;grid-template-columns:355px 1fr;height:calc(100vh - 76px)}aside{padding:20px;overflow:auto;border-right:1px solid var(--line);background:#fbf8f1}h2{font:700 19px Georgia,serif;margin:0 0 8px;color:var(--wine)}h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:22px 0 8px;color:#53606b}.intro{font-size:13px;line-height:1.48;margin:0}.search{width:100%;padding:10px 11px;border:1px solid #c8bdab;border-radius:7px;background:white;font-size:14px}.range-label{display:flex;justify-content:space-between;font-size:13px;font-weight:700}.slider{width:100%;accent-color:var(--wine)}.ticks{display:flex;justify-content:space-between;font-size:10px;color:#65717c}.checklist{display:grid;gap:7px;font-size:13px}.checklist label{display:flex;gap:8px;align-items:center}.checklist label:has(input:checked){font-weight:700;color:var(--wine)}.results{margin-top:16px;border-top:1px solid var(--line)}.item{padding:12px 2px;border-bottom:1px solid #e7dfd1;cursor:pointer}.item:hover .item-title{text-decoration:underline}.item-title{font-weight:700;font-size:14px}.meta{font-size:12px;color:#65717c;margin-top:3px}.empty{font-size:13px;color:#65717c;padding:14px 0}#map{height:100%;width:100%}.leaflet-popup-content{min-width:260px;font-family:Inter,system-ui,sans-serif;max-width:300px}.popup-title{font:700 17px Georgia,serif;color:var(--wine);margin-bottom:5px}.popup-meta{font-size:12px;color:#5a6570;margin-bottom:8px}.popup-text{font-size:13px;line-height:1.35}.badge{font-size:10px;padding:3px 6px;background:#efe5d1;border-radius:10px;margin-left:4px}.certainty{font-size:10px;padding:2px 6px;border-radius:8px;color:#fff;margin-left:4px}.c-confirme{background:#3d6b3d}.c-probable{background:#8a6d1c}.c-approx{background:#8a4a1c}.sources{margin-top:8px;font-size:11px;line-height:1.4;border-top:1px dashed #cfc4ae;padding-top:6px;color:#4a5460}.sources a{color:#3a5a86;text-decoration:none}.sources a:hover{text-decoration:underline}.sources li{margin-bottom:4px}.sources ul{margin:4px 0 0;padding-left:16px}.srctype{font-style:italic;color:#83705a}.popup-img{width:100%;height:130px;object-fit:cover;border-radius:6px;margin-bottom:8px;display:block}.img-credit{font-size:10px;color:#8b8378;margin-bottom:8px;line-height:1.3;font-style:italic}.popup-tabs{display:flex;gap:4px;margin-bottom:8px;border-bottom:1px solid #e2d9c8}.popup-tab{font-size:11px;padding:5px 9px;cursor:pointer;border:none;background:none;color:#65717c;border-bottom:2px solid transparent;font-weight:600}.popup-tab.active{color:var(--wine);border-bottom-color:var(--wine)}.popup-pane{display:none}.popup-pane.active{display:block}.moves-legend{margin-top:6px;font-size:11px}.moves-legend div{display:flex;align-items:center;gap:6px;margin-bottom:3px}.moves-swatch{display:inline-block;width:16px;height:3px;border-radius:2px}.moves-hint{font-size:11px;color:#65717c;margin-top:4px}.moves-empty{font-size:12px;color:#65717c}.keypoint-icon span{display:block;width:10px;height:10px;background:#fff;border:2px solid #2a2622;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.6)}.keypoint-icon span{cursor:pointer;transition:transform .15s}.keypoint-icon:hover span{transform:scale(1.3)}.kp-popup{font-size:12px}.kp-desc{margin-top:4px;color:#4a4438;line-height:1.4}.kp-tooltip{font-size:11px;font-weight:600}.leaflet-control-layers{font-family:Inter,system-ui,sans-serif;border-radius:8px!important;box-shadow:0 2px 8px rgba(0,0,0,.15)!important;border:1px solid var(--line)!important}.leaflet-control-layers-base label{font-size:12.5px;padding:3px 4px;display:flex;align-items:center;gap:5px}.leaflet-control-layers-toggle{display:none}.ctx-block{margin-bottom:10px}.ctx-label{font-size:10px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:var(--wine);margin-bottom:3px}.ctx-text{font-size:12.5px;line-height:1.45;color:#332e26}
@@ -32378,6 +32378,428 @@ image:'https://upload.wikimedia.org/wikipedia/commons/1/1f/Almanach_Royal_1686_d
       t:'Yugoslavia: Tension prevails in Presevo Valley',
       u:'https://www.rferl.org/amp/1095754.html',
       type:'presse ; contexte des affrontements'
+    }
+  ]
+},
+/* ============================================================
+   GUERRE DE SEPT ANS
+   BLOC 1 — EUROPE, 1756–1757
+   FICHES SYA-001 À SYA-007
+
+   Minorque (combat naval), Pirna, Lobositz, Prague,
+   Kolín, Rossbach et Leuthen.
+
+   Bloc non exhaustif : les autres engagements européens,
+   américains, indiens, caribéens et navals seront traités
+   dans des blocs distincts, sans doublon avec ces fiches.
+
+   Les coordonnées sont des repères représentatifs.
+   Les bilans sont attribués à leurs sources, non harmonisés.
+   Aucun mouvement n'est tracé : les sources consultées
+   ne permettent pas un tracé documenté.
+   ============================================================ */
+
+/* SYA-001 — Minorque */
+{
+  id:'minorque1756',
+  name:'Bataille navale de Minorque',
+  year:1756,
+  period:'XVIIIe siècle',
+  type:'Bataille navale',
+  place:'Au large de Minorque, Méditerranée occidentale',
+  coords:[39.7,4.2],
+  conflict:'Guerre de Sept Ans',
+  outcome:'Victoire stratégique française',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 20 mai 1756, les flottes française et britannique s’affrontent au large de Minorque. C’est le premier combat naval de la guerre en Europe.',
+  context:{
+    preambule:'Le combat intervient peu après le début de la guerre et concerne l’accès à Minorque, île alors tenue par la Grande-Bretagne.',
+    deroule:'Les deux flottes se rencontrent en mer. La synthèse consultée présente le résultat comme une victoire stratégique française, sans détailler les manœuvres.',
+    apres:'La fiche concerne uniquement le combat naval. Le siège terrestre du fort Saint-Philippe est une autre opération.',
+    forces:'Flotte française contre flotte britannique. Les effectifs et les vaisseaux ne sont pas fixés ici.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu.'
+  },
+  keypoints:[
+    {
+      name:'Au large de Minorque — repère maritime',
+      coords:[39.7,4.2],
+      desc:'Repère maritime très approximatif. La position exacte de la rencontre des flottes n’est pas établie ici.'
+    }
+  ],
+  movements:[],
+  visits:[],
+  image:'',
+  credit:'Aucune image vérifiée pour cette fiche. Ne pas utiliser une image d’un autre combat naval.',
+  sources:[
+    {
+      a:'History Map World',
+      t:'Seven Years’ War (1756–1763) — Battle of Minorca',
+      u:'https://historymapworld.com/en/wars/seven-years-war',
+      type:'synthèse en ligne non académique ; date et résultat à recouper'
+    },
+    {
+      a:'Wikipédia',
+      t:'Battles of the Seven Years’ War',
+      u:'https://en.wikipedia.org/wiki/Battles_of_the_Seven_Years%27_War',
+      type:'inventaire secondaire des engagements'
+    }
+  ]
+},
+
+/* SYA-002 — Pirna */
+{
+  id:'pirna1756',
+  name:'Siège de Pirna',
+  year:1756,
+  period:'XVIIIe siècle',
+  type:'Siège',
+  place:'Pirna, Saxe',
+  coords:[50.963,13.937],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Capitulation de l’armée saxonne',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Du 11 septembre au 14 octobre 1756, l’armée saxonne est bloquée à Pirna puis se rend à Hans Karl von Winterfeldt.',
+  context:{
+    preambule:'La Prusse envahit la Saxe au début de la guerre et cherche à neutraliser son armée.',
+    deroule:'L’armée saxonne est encerclée et bloquée dans le secteur de Pirna. Elle capitule le 14 octobre 1756.',
+    apres:'La capitulation permet à la Prusse de contrôler la Saxe, mais n’empêche pas la poursuite de la guerre. Le blocus et la reddition sont décrits dans une seule fiche, afin d’éviter un doublon avec d’autres opérations.',
+    forces:'Armée saxonne contre forces prussiennes. Les effectifs ne sont pas fixés ici.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu.'
+  },
+  keypoints:[
+    {
+      name:'Pirna',
+      coords:[50.963,13.937],
+      desc:'Repère urbain. Le camp saxon et les lignes prussiennes ne sont pas localisés ici.'
+    }
+  ],
+  movements:[],
+  visits:[],
+  image:'',
+  credit:'Aucune image vérifiée pour cette fiche. Ne pas illustrer le siège par une scène d’une autre bataille.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Battles of the Seven Years’ War',
+      u:'https://en.wikipedia.org/wiki/Battles_of_the_Seven_Years%27_War',
+      type:'inventaire secondaire ; dates du blocus et de la reddition'
+    },
+    {
+      a:'Wikipédia',
+      t:'Third Silesian War',
+      u:'https://en.wikipedia.org/wiki/Third_Silesian_War',
+      type:'synthèse secondaire du théâtre européen'
+    }
+  ]
+},
+
+/* SYA-003 — Lobositz */
+{
+  id:'lobositz1756',
+  name:'Bataille de Lobositz',
+  year:1756,
+  period:'XVIIIe siècle',
+  type:'Bataille rangée',
+  place:'Lobositz / Lovosice, Bohême',
+  coords:[50.514,14.052],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Victoire tactique prussienne ; succès stratégique autrichien',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 1er octobre 1756, Frédéric II affronte à Lobositz l’armée autrichienne de Browne, qui tente de secourir les Saxons bloqués à Pirna.',
+  context:{
+    preambule:'Pour empêcher les Autrichiens de libérer l’armée saxonne, Frédéric marche en Bohême et rencontre Browne près de Lobositz.',
+    deroule:'Browne occupe une position défendable autour du village. La bataille est la première grande bataille terrestre de la guerre.',
+    apres:'Les sources la présentent comme une victoire tactique prussienne mais stratégiquement favorable aux Autrichiens. Elle ne met pas fin à la campagne de Saxe.',
+    forces:'Armée prussienne de Frédéric II contre armée autrichienne de Maximilian Ulysses Browne. Les effectifs ne sont pas fixés ici.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu.'
+  },
+  keypoints:[
+    {
+      name:'Lobositz / Lovosice',
+      coords:[50.514,14.052],
+      desc:'Repère de localité. Les positions des armées ne sont pas localisées ici.'
+    }
+  ],
+  movements:[],
+  visits:[
+    {
+      kind:'Documentation',
+      title:'BattlefieldTravels — études de batailles de la guerre de Sept Ans',
+      text:'Page de présentation de plusieurs champs de bataille, dont Lobositz. Complément documentaire non vérifié ; contrôler l’accès local et les emplacements avant toute visite.',
+      url:'https://battlefieldtravels.com/battle-studies/seven-years-war-battles/'
+    }
+  ],
+  image:'',
+  credit:'Aucune image vérifiée pour cette fiche. Une peinture ou carte ultérieure devrait être sourcée précisément.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Third Silesian War',
+      u:'https://en.wikipedia.org/wiki/Third_Silesian_War',
+      type:'synthèse secondaire ; contexte du 1er octobre 1756'
+    },
+    {
+      a:'Wikipédia',
+      t:'Battles of the Seven Years’ War',
+      u:'https://en.wikipedia.org/wiki/Battles_of_the_Seven_Years%27_War',
+      type:'inventaire ; résultat tactique et stratégique'
+    },
+    {
+      a:'Britannica',
+      t:'Timeline of the Seven Years’ War',
+      u:'https://www.britannica.com/summary/Timeline-of-the-Seven-Years-War',
+      type:'chronologie ; date et contexte'
+    }
+  ]
+},
+
+/* SYA-004 — Prague */
+{
+  id:'prague1757',
+  name:'Bataille de Prague',
+  year:1757,
+  period:'XVIIIe siècle',
+  type:'Bataille rangée',
+  place:'Est de Prague, Štěrboholy, Bohême',
+  coords:[50.062,14.55],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Victoire prussienne coûteuse',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 6 mai 1757 selon la plupart des sources, la Prusse bat l’armée autrichienne de Charles de Lorraine à l’est de Prague, au prix d’un combat confus et très coûteux.',
+  context:{
+    preambule:'Les colonnes prussiennes se réunissent au nord de Prague pendant que les Autrichiens se replient et se reforment à l’est de la ville.',
+    deroule:'La bataille se déroule dans le secteur de Štěrboholy. Une source la qualifie de bataille confuse et chère pour la Prusse.',
+    apres:'Frédéric assiège ensuite Prague, mais la défaite de Kolín l’oblige à lever le siège et à quitter la Bohême.',
+    forces:'Armée prussienne de Frédéric II contre armée autrichienne de Charles de Lorraine. Les effectifs ne sont pas fixés ici.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu. La date varie entre le 5 mai dans un tableau secondaire et le 6 mai dans plusieurs autres sources.'
+  },
+  keypoints:[
+    {
+      name:'Štěrboholy — repère du champ de bataille',
+      coords:[50.062,14.55],
+      desc:'Repère approximatif tiré du nom alternatif de la bataille. Les lignes de combat ne sont pas localisées ici.'
+    }
+  ],
+  movements:[],
+  visits:[],
+  image:'',
+  credit:'Aucune image vérifiée pour cette fiche. Une image d’une autre bataille de 1757 ne doit pas être utilisée.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Third Silesian War',
+      u:'https://en.wikipedia.org/wiki/Third_Silesian_War',
+      type:'synthèse secondaire ; manœuvres de mai 1757'
+    },
+    {
+      a:'British Battles',
+      t:'Seven Years War — Battle of Prague',
+      u:'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/',
+      type:'site de vulgarisation historique ; date du 6 mai et caractère coûteux'
+    },
+    {
+      a:'History Map World',
+      t:'Battle of Štěrboholy / Prague',
+      u:'https://historymapworld.com/en/wars/seven-years-war',
+      type:'synthèse en ligne non académique ; nom alternatif et date'
+    },
+    {
+      a:'Wikipédia',
+      t:'Battles of the Seven Years’ War',
+      u:'https://en.wikipedia.org/wiki/Battles_of_the_Seven_Years%27_War',
+      type:'inventaire ; date divergente du 5 mai'
+    }
+  ]
+},
+
+/* SYA-005 — Kolín */
+{
+  id:'kolin1757',
+  name:'Bataille de Kolín',
+  year:1757,
+  period:'XVIIIe siècle',
+  type:'Bataille rangée',
+  place:'Kolín, Bohême',
+  coords:[50.03,15.17],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Victoire autrichienne décisive ; la Prusse quitte la Bohême',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 18 juin 1757, l’armée autrichienne de Daun bat les Prussiens de Frédéric II près de Kolín. Ils doivent lever le siège de Prague et se retirer de Bohême.',
+  context:{
+    preambule:'Après la bataille de Prague, les Prussiens assiègent la ville. L’armée de Daun s’approche pour secourir la garnison.',
+    deroule:'Frédéric attaque l’armée autrichienne près de Kolín. Une source parle de 54 000 Autrichiens contre 34 000 Prussiens.',
+    apres:'La position prussienne est ruinée. Les troupes lèvent le siège, quittent la Bohême et sont poursuivies par Daun, dont l’armée est renforcée par la garnison de Prague.',
+    forces:'Armée autrichienne de Leopold von Daun contre armée prussienne de Frédéric II ; effectifs attribués à une source non académique.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu. La défaite est décrite comme décisive par plusieurs synthèses.'
+  },
+  keypoints:[
+    {
+      name:'Secteur de Kolín',
+      coords:[50.03,15.17],
+      desc:'Repère régional arrondi. Il ne localise pas les lignes des deux armées ni les points d’attaque prussiens.'
+    }
+  ],
+  movements:[],
+  visits:[
+    {
+      kind:'Documentation',
+      title:'BattlefieldTravels — études de batailles de la guerre de Sept Ans',
+      text:'Page de présentation de plusieurs champs de bataille, dont Kolín. Complément documentaire non vérifié ; contrôler l’accès local avant toute visite.',
+      url:'https://battlefieldtravels.com/battle-studies/seven-years-war-battles/'
+    }
+  ],
+  image:'',
+  credit:'Aucune image vérifiée pour cette fiche. Les peintures repérées n’ont pas été retenues faute de provenance contrôlée.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Third Silesian War',
+      u:'https://en.wikipedia.org/wiki/Third_Silesian_War',
+      type:'synthèse secondaire ; défaite prussienne et retrait de Bohême'
+    },
+    {
+      a:'History Map World',
+      t:'Battle of Kolín',
+      u:'https://historymapworld.com/en/wars/seven-years-war',
+      type:'source des effectifs de 54 000 et 34 000 hommes ; synthèse non académique'
+    },
+    {
+      a:'Britannica',
+      t:'Timeline of the Seven Years’ War',
+      u:'https://www.britannica.com/summary/Timeline-of-the-Seven-Years-War',
+      type:'chronologie ; date de la défaite prussienne'
+    }
+  ]
+},
+
+/* SYA-006 — Rossbach */
+{
+  id:'rossbach1757',
+  name:'Bataille de Rossbach',
+  year:1757,
+  period:'XVIIIe siècle',
+  type:'Bataille rangée',
+  place:'Rossbach, Saxe',
+  coords:[51.27,11.89],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Victoire prussienne contre l’armée franco-impériale',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 5 novembre 1757, une partie de l’armée prussienne détruit en une quatre-vingt-dix minutes l’armée franco-impériale de Soubise près de Rossbach.',
+  context:{
+    preambule:'Après une série de manœuvres, un corps prussien sous Frédéric trouve et engage la force de Soubise, beaucoup plus nombreuse.',
+    deroule:'La bataille dure environ quatre-vingt-dix minutes selon la synthèse consultée.',
+    apres:'La victoire rétablit le prestige prussien après Kolín. Elle prépare la campagne de Silésie qui aboutit à Leuthen un mois plus tard.',
+    forces:'Prussiens de Frédéric II contre armée franco-impériale du prince de Soubise. Les effectifs ne sont pas fixés ici.',
+    pertes:'Selon Wikipédia, Frédéric perd moins de 1 000 hommes et les forces franco-impériales environ 10 000 hommes. Ces chiffres sont attribués à cette seule source.'
+  },
+  keypoints:[
+    {
+      name:'Rossbach',
+      coords:[51.27,11.89],
+      desc:'Repère de localité en Saxe-Anhalt. Le champ de bataille précis n’est pas localisé ici.'
+    }
+  ],
+  movements:[],
+  visits:[],
+  image:'https://commons.wikimedia.org/wiki/Special:FilePath/Schlacht_bei_Ro%C3%9Fbach.jpg?width=960',
+  credit:'Peinture de la bataille de Rossbach, via Wikimedia Commons. Représentation artistique : auteur, date et licence non vérifiés ici, à contrôler dans la notice du fichier. Elle ne documente pas un moment précis.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Third Silesian War — Battle of Rossbach',
+      u:'https://en.wikipedia.org/wiki/Third_Silesian_War',
+      type:'synthèse secondaire ; durée et bilans attribués'
+    },
+    {
+      a:'British Battles',
+      t:'Seven Years War — Battle of Rossbach',
+      u:'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/',
+      type:'site de vulgarisation historique ; date et adversaires'
+    },
+    {
+      a:'Britannica',
+      t:'Timeline of the Seven Years’ War',
+      u:'https://www.britannica.com/summary/Timeline-of-the-Seven-Years-War',
+      type:'chronologie ; victoire de 1757'
+    },
+    {
+      a:'Wikimedia Commons',
+      t:'Schlacht bei Roßbach',
+      u:'https://commons.wikimedia.org/wiki/File:Schlacht_bei_Ro%C3%9Fbach.jpg',
+      type:'provenance de l’illustration'
+    }
+  ]
+},
+
+/* SYA-007 — Leuthen */
+{
+  id:'leuthen1757',
+  name:'Bataille de Leuthen',
+  year:1757,
+  period:'XVIIIe siècle',
+  type:'Bataille rangée',
+  place:'Leuthen / Lutynia, Silésie',
+  coords:[51.11,16.78],
+  conflict:'Guerre de Sept Ans — troisième guerre de Silésie',
+  outcome:'Victoire prussienne',
+  certainty:'confirmé',
+  color:'#345b8c',
+  text:'Le 5 décembre 1757, Frédéric II bat à Leuthen une armée autrichienne plus nombreuse commandée par Charles de Lorraine et Daun, en utilisant l’ordre oblique.',
+  context:{
+    preambule:'Après Rossbach, Frédéric marche vers la Silésie pour affronter l’armée autrichienne qui a repris l’initiative.',
+    deroule:'Les Prussiens engagent les Autrichiens et exploitent leur manœuvre d’ordre oblique, selon l’inventaire consulté.',
+    apres:'La bataille est généralement présentée comme une grande victoire prussienne. Les sources consultées ne fournissent pas ici de bilan détaillé.',
+    forces:'Armée prussienne de Frédéric II contre armée autrichienne de Charles de Lorraine et Daun, plus nombreuse. Les effectifs ne sont pas fixés ici.',
+    pertes:'Aucun bilan numérique harmonisé n’est retenu.'
+  },
+  keypoints:[
+    {
+      name:'Leuthen / Lutynia',
+      coords:[51.11,16.78],
+      desc:'Repère régional arrondi. Il ne localise pas le champ de bataille précis ni les mouvements d’ordre oblique.'
+    }
+  ],
+  movements:[],
+  visits:[
+    {
+      kind:'Documentation',
+      title:'BattlefieldTravels — études de batailles de la guerre de Sept Ans',
+      text:'Page de présentation de plusieurs champs de bataille, dont Leuthen. Complément documentaire non vérifié ; contrôler l’accès local avant toute visite.',
+      url:'https://battlefieldtravels.com/battle-studies/seven-years-war-battles/'
+    }
+  ],
+  image:'https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Leuthen_2.jpg?width=960',
+  credit:'Peinture liée à la bataille de Leuthen, via Wikimedia Commons. Représentation artistique : auteur, date et licence non vérifiés ici, à contrôler dans la notice du fichier. Elle ne documente pas une phase précise.',
+  sources:[
+    {
+      a:'Wikipédia',
+      t:'Battles of the Seven Years’ War',
+      u:'https://en.wikipedia.org/wiki/Battles_of_the_Seven_Years%27_War',
+      type:'inventaire ; date et ordre oblique'
+    },
+    {
+      a:'History Map World',
+      t:'Battle of Leuthen',
+      u:'https://historymapworld.com/en/wars/seven-years-war',
+      type:'synthèse en ligne non académique ; commandants'
+    },
+    {
+      a:'British Battles',
+      t:'Seven Years War — Battle of Leuthen',
+      u:'https://www.britishbattles.com/frederick-the-great-wars/seven-years-war/',
+      type:'site de vulgarisation historique ; caractère majeur de la bataille'
+    },
+    {
+      a:'Wikimedia Commons',
+      t:'Battle of Leuthen 2',
+      u:'https://commons.wikimedia.org/wiki/File:Battle_of_Leuthen_2.jpg',
+      type:'provenance de l’illustration'
     }
   ]
 },];
