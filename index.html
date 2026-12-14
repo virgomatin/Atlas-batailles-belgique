@@ -210,60 +210,7 @@
   .popup-minimized-restore{min-height:42px;font-size:13px}
   .popup-minimized-close{width:42px}
 }
-/* Publicité : emplacements hors carte et hors contenus documentaires. */
-.ad-slot{
-  margin:20px 0 4px;
-  padding:12px 13px;
-  border:1px solid #ddd2bf;
-  border-radius:8px;
-  background:#f7f2e8;
-  color:#4e4a43;
-}
-.ad-label{
-  display:block;
-  margin:0 0 7px;
-  color:#8b8378;
-  font-size:9px;
-  font-weight:700;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-}
-.ad-content{
-  min-height:58px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  font-size:12px;
-  line-height:1.4;
-  color:#66717a;
-}
-.ad-note{
-  margin:7px 0 0;
-  font-size:10px;
-  line-height:1.35;
-  color:#837b70;
-}
-.ad-top{
-  position:absolute;
-  right:156px;
-  top:10px;
-  margin:0;
-  width:250px;
-  min-height:50px;
-  padding:7px 10px;
-}
-.ad-top .ad-label{margin-bottom:2px}
-.ad-top .ad-content{min-height:27px;font-size:11px}
-.ad-top .ad-note{display:none}
-
-@media(max-width:1000px){
-  .ad-top{display:none}
-}
-@media(max-width:760px){
-  .ad-slot{margin:16px 0 4px}
-}
-  .visits-list {
+.visits-list {
   display: grid;
   gap: 8px;
 }
@@ -543,6 +490,9 @@
   .help-tip{position:static!important;display:none;width:auto!important;margin:8px 0 0;opacity:1!important;visibility:visible!important;pointer-events:auto!important;box-shadow:none}
   .help-tip.help-tip-open{display:block}
 }
+
+/* Huit familles lisibles, sans la longue liste des variantes historiques. */
+#types.checklist{max-height:none;overflow:visible}
 </style>
 <style>
 .search-results{margin-top:10px;border:1px solid var(--line);border-radius:8px;background:#fffdf8;overflow:hidden}
@@ -554,42 +504,8 @@
 .search-result-item .item-title{font-size:13px}
 .search-result-kind{display:block;margin-top:3px;color:#65717c;font-size:11px}
 .search-results-empty{padding:12px 10px;color:#65717c;font-size:13px}
-</style><style id="atlas-privacy-styles">
-#atlas-privacy-panel[hidden],#atlas-map-privacy-status[hidden]{display:none!important}
-#atlas-privacy-panel{position:fixed;z-index:100000;left:50%;bottom:58px;transform:translateX(-50%);width:min(760px,calc(100vw - 24px));max-height:80vh;overflow:auto;background:#fffdf7;color:#15212b;border:2px solid #7a1f2b;border-radius:12px;padding:18px;box-shadow:0 6px 40px #0005;font:14px/1.5 system-ui,sans-serif;box-sizing:border-box}
-#atlas-privacy-panel h2{margin:0 0 8px;font-size:19px;color:#7a1f2b}#atlas-privacy-panel p{margin:8px 0}
-.atlas-privacy-choice{display:flex;gap:10px;align-items:flex-start;padding:8px 0}.atlas-privacy-choice input{margin-top:5px;flex-shrink:0;width:17px;height:17px}
-.atlas-privacy-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.atlas-privacy-actions button,#atlas-privacy-open{border:1px solid #7a1f2b;background:#fff;color:#5a1820;border-radius:6px;padding:10px 12px;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer}
-.atlas-privacy-actions button{flex:1;min-width:145px}.atlas-privacy-actions button:hover,#atlas-privacy-open:hover{background:#f2e7d8}
-.atlas-privacy-actions button:focus-visible,#atlas-privacy-open:focus-visible{outline:3px solid #2362af;outline-offset:3px}
-#atlas-privacy-open{position:fixed;z-index:99990;left:12px;bottom:12px;box-shadow:0 2px 8px #0002}
-#atlas-map-privacy-status{position:absolute;z-index:450;left:56px;right:60px;top:10px;margin:auto;max-width:520px;padding:8px 10px;background:#fffdf7ed;border:1px solid #d8cfbf;border-radius:6px;font:12px/1.4 system-ui,sans-serif;pointer-events:none;color:#15212b}
-.atlas-private-media{margin:8px 0}.atlas-media-note{padding:10px;border:1px dashed #b5a98e;border-radius:5px;background:#f7f3e9;color:#514a3e;font:12px/1.5 system-ui,sans-serif}
-.atlas-privacy-small{font-size:12px;color:#514a3e}.atlas-privacy-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@media(max-width:600px){#atlas-privacy-panel{bottom:62px;padding:12px;max-height:75vh}.atlas-privacy-actions{gap:6px}.atlas-privacy-actions button{min-width:120px}#atlas-privacy-open{left:6px;bottom:8px;font-size:12px;padding:9px}#atlas-map-privacy-status{left:48px;right:48px;font-size:11px}}
-</style>
-</head>
-<body>
-<button id="atlas-privacy-open" type="button" aria-controls="atlas-privacy-panel">Cookies et confidentialité</button>
-<section id="atlas-privacy-panel" role="region" aria-labelledby="atlas-privacy-title" hidden>
- <h2 id="atlas-privacy-title">Cookies et contenus externes</h2>
- <p>Aucun outil publicitaire ou de mesure d’audience n’a été identifié dans le code de cet atlas. Votre choix est mémorisé localement dans ce navigateur pendant au maximum 180 jours ; il ne s’agit pas d’un identifiant publicitaire.</p>
- <p>Les fonds de carte et les illustrations ci-dessous restent bloqués tant que vous ne les avez pas autorisés. Les refuser n’empêche pas de consulter les fiches et leurs repères.</p>
- <label class="atlas-privacy-choice"><input type="checkbox" checked disabled><span>Fonctionnement nécessaire : mémorisation de ce choix, uniquement après votre décision.</span></label>
- <label class="atlas-privacy-choice"><input id="atlas-choice-maps" type="checkbox"><span>Autoriser les fonds de carte externes : OpenStreetMap, OpenTopoMap, OpenRailwayMap et services Ferraris wallon et flamand. Ces fournisseurs reçoivent notamment votre adresse IP et les zones demandées.</span></label>
- <label class="atlas-privacy-choice"><input id="atlas-choice-images" type="checkbox"><span>Autoriser les illustrations et cartes historiques externes : Wikimedia et autres hébergeurs indiqués dans les fiches. Ces chargements communiquent notamment votre adresse IP au fournisseur.</span></label>
- <p class="atlas-privacy-small">Les fichiers techniques Leaflet sont chargés depuis le CDN unpkg.com pour faire fonctionner l’interface : ces chargements techniques ne sont pas désactivés par ces choix. Les sites ouverts volontairement par un lien ont leurs propres politiques. Ce panneau n’audite pas les cookies ajoutés par l’hébergement du site ou une plateforme d’intégration.</p>
- <p class="atlas-privacy-small">Vous pouvez modifier ou retirer votre choix à tout moment avec « Cookies et confidentialité ». Le retrait bloque les chargements futurs ; il n’annule pas les communications déjà effectuées. <a href="https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi" target="_blank" rel="noopener noreferrer">Informations de la CNIL</a>.</p>
- <div class="atlas-privacy-actions"><button id="atlas-privacy-deny" type="button">Tout refuser</button><button id="atlas-privacy-save" type="button">Enregistrer mes choix</button><button id="atlas-privacy-accept" type="button">Tout accepter</button></div>
-</section>
-<p id="atlas-privacy-live" class="atlas-privacy-sr" aria-live="polite"></p>
-<header><div class="brand"><h1 data-i18n="site_title">Atlas des batailles de Belgique et d'ailleurs</h1><p data-i18n="site_subtitle">Prototype documentaire — champs de bataille, sièges et combats sur le territoire belge actuel et hors de nos frontières</p></div><div class="ad-slot ad-top" data-provider="placeholder" aria-label="Emplacement publicitaire">
-  <span class="ad-label">Publicité</span>
-  <div class="ad-content">
-    Espace partenaire culturel ou annonce contextuelle.
-  </div>
-</div><div class="lang-selector" id="langSelector"><button class="lang-btn active" data-lang="fr" type="button" title="Français">FR</button><button class="lang-btn" data-lang="nl" type="button" title="Nederlands">NL</button><button class="lang-btn" data-lang="de" type="button" title="Deutsch">DE</button><button class="lang-btn" data-lang="en" type="button" title="English">EN</button></div><button id="compareLaunch" class="compare-launch" type="button" aria-controls="comparePanel" aria-expanded="false"><span data-i18n="compare_button">Comparer</span><span id="compareCount" class="compare-count">0/2</span></button><div class="header-count" id="counter"></div></header>
+</style></head>
+<body><header><div class="brand"><h1 data-i18n="site_title">Atlas des batailles de Belgique et d'ailleurs</h1><p data-i18n="site_subtitle">Prototype documentaire — champs de bataille, sièges et combats sur le territoire belge actuel et hors de nos frontières</p></div><div class="lang-selector" id="langSelector"><button class="lang-btn active" data-lang="fr" type="button" title="Français">FR</button><button class="lang-btn" data-lang="nl" type="button" title="Nederlands">NL</button><button class="lang-btn" data-lang="de" type="button" title="Deutsch">DE</button><button class="lang-btn" data-lang="en" type="button" title="English">EN</button></div><button id="compareLaunch" class="compare-launch" type="button" aria-controls="comparePanel" aria-expanded="false"><span data-i18n="compare_button">Comparer</span><span id="compareCount" class="compare-count">0/2</span></button><div class="header-count" id="counter"></div></header>
 <main><aside id="mobileExplorerPanel"><div class="mobile-sheet-handle" aria-hidden="true"></div>
 <button
   id="mobileSheetClose"
@@ -597,7 +513,7 @@
   type="button"
   aria-label="Fermer le panneau d’exploration">
   ×
-</button><h2 data-i18n="explore_title">Explorer la carte</h2><p class="intro" data-i18n="intro">Chaque fiche indique un niveau de certitude et cite au moins deux sources indépendantes lorsque disponibles (source primaire/contemporaine + étude moderne). Les localisations sont des points représentatifs.</p><h3><span data-i18n="s_search">Recherche</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Recherche">?</button><span class="help-tip" data-i18n="help_search">Tapez un nom de bataille, un lieu ou un conflit. La liste et la carte se mettent à jour en temps réel. Laissez vide pour tout afficher.</span></span></h3><input id="search" class="search" placeholder="Nom, lieu, conflit…" aria-label="Rechercher"><h3><span data-i18n="s_period">Période</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Période">?</button><span class="help-tip" data-i18n="help_period">Déplacez les deux curseurs pour n'afficher que les événements compris dans une tranche d'années. Les marqueurs hors intervalle sont masqués.</span></span></h3><div class="range-label"><span id="minLabel">1825</span><span id="maxLabel">1835</span></div><input class="slider" type="range" id="minYear" min="-3000" max="1945" value="1825"><input class="slider" type="range" id="maxYear" min="-3000" max="1945" value="1835"><div class="ticks"><span>-3000</span><span>0</span><span>500</span><span>1000</span><span>1500</span><span>1945</span></div><h3><span data-i18n="s_periods">Périodes historiques</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Périodes historiques">?</button><span class="help-tip" data-i18n="help_periods">Cochez une ou plusieurs cases pour filtrer par époque. Les étiquettes en gras signalent les périodes actives. Utilisez le bouton ci-dessous pour tout activer ou désactiver d'un coup.</span></span></h3><div class="filter-actions"><button id="clearFilters" class="filter-action" type="button">Désélectionner toutes les options</button></div><div class="checklist" id="periods"></div><h3><span data-i18n="s_types">Type d'événement</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Type d'événement">?</button><span class="help-tip" data-i18n="help_types">Filtrez par nature des combats : bataille rangée, siège, escarmouche, front de positions… Plusieurs types peuvent être actifs en même temps.</span></span></h3><div class="filter-actions"><button id="clearTypes" class="filter-action" type="button">Désélectionner toutes les options</button></div>
+</button><h2 data-i18n="explore_title">Explorer la carte</h2><p class="intro" data-i18n="intro">Chaque fiche indique un niveau de certitude et cite au moins deux sources indépendantes lorsque disponibles (source primaire/contemporaine + étude moderne). Les localisations sont des points représentatifs.</p><h3><span data-i18n="s_search">Recherche</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Recherche">?</button><span class="help-tip" data-i18n="help_search">Tapez un nom de bataille, un lieu ou un conflit. La liste et la carte se mettent à jour en temps réel. Laissez vide pour tout afficher.</span></span></h3><input id="search" class="search" placeholder="Nom, lieu, conflit…" aria-label="Rechercher"><h3><span data-i18n="s_period">Période</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Période">?</button><span class="help-tip" data-i18n="help_period">Déplacez les deux curseurs pour n'afficher que les événements compris dans une tranche d'années. Les marqueurs hors intervalle sont masqués.</span></span></h3><div class="range-label"><span id="minLabel">1825</span><span id="maxLabel">1835</span></div><input class="slider" type="range" id="minYear" min="-3000" max="1945" value="1825"><input class="slider" type="range" id="maxYear" min="-3000" max="1945" value="1835"><div class="ticks"><span>-3000</span><span>0</span><span>500</span><span>1000</span><span>1500</span><span>1945</span></div><h3><span data-i18n="s_periods">Périodes historiques</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Périodes historiques">?</button><span class="help-tip" data-i18n="help_periods">Cochez une ou plusieurs cases pour filtrer par époque. Les étiquettes en gras signalent les périodes actives. Utilisez le bouton ci-dessous pour tout activer ou désactiver d'un coup.</span></span></h3><div class="filter-actions"><button id="clearFilters" class="filter-action" type="button">Désélectionner toutes les options</button></div><div class="checklist" id="periods"></div><h3><span data-i18n="s_types">Familles d’événements</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : Familles d’événements">?</button><span class="help-tip" data-i18n="help_types">Huit grandes familles regroupent les variantes de types. Le libellé précis reste dans chaque fiche. Plusieurs familles peuvent être actives. Les nombres indiquent le total des fiches de chaque famille, toutes périodes confondues.</span></span></h3><div class="filter-actions"><button id="clearTypes" class="filter-action" type="button">Désélectionner toutes les options</button></div>
 <div class="checklist" id="types"></div>
 
 <div class="poi-section">
@@ -608,16 +524,7 @@
 <div class="map-help-section">
   <h3><span data-i18n="s_map">Lire la carte</span><span class="help-wrap"><button class="help-btn" type="button" aria-label="Aide : lire la carte">?</button><span class="help-tip" data-i18n-html="help_map"><strong>Marqueurs de bataille</strong>Couleur = époque. Survol = nom. Clic = fiche détaillée avec sources et mouvements.<br><br><strong>Flèches de mouvement</strong>Dans l'onglet Mouvements d'une fiche, chaque couleur représente une armée ou unité. Les petits cercles blancs sont des lieux-clés géoréférencés.<br><br><strong>Couches de fond</strong>OSM standard, topographie avec courbes de niveau, ou carte Ferraris 1777 (Belgique uniquement).</span></span></h3>
 </div>
-<div class="results" id="results"></div><div class="ad-slot" data-provider="placeholder" aria-label="Emplacement publicitaire">
-  <span class="ad-label">Publicité</span>
-  <div class="ad-content">
-    Espace réservé à un partenaire : musée, librairie, site mémoriel ou contenu culturel pertinent.
-  </div>
-  <p class="ad-note">
-    Cet emplacement ne collecte aucune donnée et ne gêne pas la lecture.
-    Remplacez son contenu par le code de votre régie ou d’un partenaire direct.
-  </p>
-</div></aside><div id="map"></div></main><button
+<div class="results" id="results"></div></aside><div id="map"></div></main><button
   id="mobileExplorerToggle"
   class="mobile-explorer-toggle"
   type="button"
@@ -642,126 +549,6 @@
   </section>
 </div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script id="atlas-privacy-bootstrap">
-(function(){
-'use strict';
-const KEY='atlas_privacy_choices_v1';
-const MAX_AGE=180*24*60*60*1000;
-const BLANK='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
-let choice=null;
-const listeners=new Set();
-const tileLayers=new Set();
-function read(){
- try{
-  const value=JSON.parse(localStorage.getItem(KEY)||'null');
-  if(value&&value.version===1&&typeof value.maps==='boolean'&&typeof value.images==='boolean'&&Number.isFinite(value.savedAt)&&Number.isFinite(value.expiresAt)&&value.savedAt<=Date.now()&&value.expiresAt>Date.now()&&value.expiresAt-value.savedAt<=MAX_AGE+1000)return value;
- }catch(e){}
- return null;
-}
-choice=read();
-function allowed(kind){return Boolean(choice&&choice[kind]===true);}
-function escapeHTML(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function safeURL(url){try{const u=new URL(String(url),document.baseURI);return /^https?:$/.test(u.protocol)?u.href:'';}catch(e){return '';}}
-function imageHTML(url,alt,credit,className){
- const clean=safeURL(url);
- if(!clean)return '<p class="atlas-media-note">Adresse d’illustration non exploitable.</p>';
- return '<figure class="atlas-private-media" data-atlas-media-src="'+escapeHTML(clean)+'" data-atlas-media-alt="'+escapeHTML(alt)+'" data-atlas-media-class="'+escapeHTML(className||'popup-img')+'"><div data-atlas-media-body><p class="atlas-media-note">Illustration externe non chargée. Utilisez « Cookies et confidentialité » pour autoriser les illustrations.</p></div>'+(credit?'<figcaption class="img-credit">'+escapeHTML(credit)+'</figcaption>':'')+'</figure>';
-}
-function hydrate(root){
- const figures=[];
- if(root&&root.nodeType===1&&root.matches&&root.matches('figure[data-atlas-media-src]'))figures.push(root);
- if(root&&root.querySelectorAll)root.querySelectorAll('figure[data-atlas-media-src]').forEach(x=>figures.push(x));
- figures.forEach(figure=>{
-  const body=figure.querySelector('[data-atlas-media-body]');
-  if(!body)return;
-  if(!allowed('images')){
-   if(figure.dataset.atlasMediaState!=='blocked'){
-    body.querySelectorAll('img').forEach(img=>img.removeAttribute('src'));
-    body.textContent='';
-    const note=document.createElement('p');note.className='atlas-media-note';note.textContent='Illustration externe non chargée. Utilisez « Cookies et confidentialité » pour autoriser les illustrations.';body.appendChild(note);
-    figure.dataset.atlasMediaState='blocked';
-   }
-   return;
-  }
-  if(figure.dataset.atlasMediaState==='allowed')return;
-  body.textContent='';
-  const img=document.createElement('img');
-  img.alt=figure.dataset.atlasMediaAlt||'Illustration';
-  img.className=figure.dataset.atlasMediaClass||'popup-img';
-  img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
-  img.addEventListener('error',()=>{
-   if(!img.isConnected)return;
-   const note=document.createElement('p');note.className='atlas-media-note';note.textContent='L’illustration n’a pas pu être chargée. Cet échec peut venir du serveur, d’un blocage ou de l’adresse ; il ne prouve pas à lui seul que le lien est supprimé.';img.replaceWith(note);
-  },{once:true});
-  figure.dataset.atlasMediaState='allowed';
-  body.appendChild(img);
-  img.src=figure.dataset.atlasMediaSrc;
- });
-}
-function syncUI(){
- const maps=document.getElementById('atlas-choice-maps');
- const images=document.getElementById('atlas-choice-images');
- if(maps)maps.checked=allowed('maps');
- if(images)images.checked=allowed('images');
- const status=document.getElementById('atlas-map-privacy-status');
- if(status)status.hidden=allowed('maps');
-}
-function open(){
- syncUI();
- const panel=document.getElementById('atlas-privacy-panel');
- if(panel){panel.hidden=false;const first=panel.querySelector('button');if(first)first.focus();}
-}
-function save(maps,images){
- choice={version:1,maps:maps===true,images:images===true,savedAt:Date.now(),expiresAt:Date.now()+MAX_AGE};
- let stored=true;
- try{localStorage.setItem(KEY,JSON.stringify(choice));}catch(e){stored=false;}
- const panel=document.getElementById('atlas-privacy-panel');if(panel)panel.hidden=true;
- syncUI();hydrate(document);
- tileLayers.forEach(layer=>{if(typeof layer.redraw==='function')layer.redraw();});
- listeners.forEach(fn=>{try{fn({...choice});}catch(e){}});
- const message=document.getElementById('atlas-privacy-live');
- if(message)message.textContent=stored?'Votre choix est enregistré. Vous pouvez le modifier à tout moment.':'Votre choix est appliqué pour cette page, mais ce navigateur ne permet pas de le mémoriser.';
- const button=document.getElementById('atlas-privacy-open');if(button)button.focus();
-}
-window.AtlasPrivacy={allowed,imageHTML,open,save,getChoices:()=>choice?{...choice}:null,onChange:fn=>{listeners.add(fn);return()=>listeners.delete(fn);}};
-/* Installed BEFORE application initialisation: no remote tiles before opt-in. */
-if(window.L&&L.TileLayer){
- const original=L.TileLayer.prototype.createTile;
- L.TileLayer.include({createTile:function(coords,done){
-  tileLayers.add(this);
-  if(!allowed('maps')){
-   const tile=document.createElement('img');tile.alt='';tile.setAttribute('role','presentation');tile.src=BLANK;
-   if(typeof done==='function')setTimeout(()=>done(null,tile),0);
-   return tile;
-  }
-  this.options.referrerPolicy='no-referrer';
-  return original.call(this,coords,done);
- }});
-}
-function init(){
- const button=document.getElementById('atlas-privacy-open');if(button)button.addEventListener('click',open);
- const deny=document.getElementById('atlas-privacy-deny');if(deny)deny.addEventListener('click',()=>save(false,false));
- const accept=document.getElementById('atlas-privacy-accept');if(accept)accept.addEventListener('click',()=>save(true,true));
- const custom=document.getElementById('atlas-privacy-save');if(custom)custom.addEventListener('click',()=>save(document.getElementById('atlas-choice-maps').checked,document.getElementById('atlas-choice-images').checked));
- const map=document.getElementById('map');
- if(map&&!document.getElementById('atlas-map-privacy-status')){
-  const status=document.createElement('div');status.id='atlas-map-privacy-status';status.textContent='Fonds de carte externes désactivés. Les fiches et les repères restent disponibles. Modifiez ce choix dans « Cookies et confidentialité ».';map.appendChild(status);
- }
- syncUI();hydrate(document);
- if(typeof MutationObserver!=='undefined'){
-  const observer=new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(node=>{if(node.nodeType===1)hydrate(node);})));
-  observer.observe(document.body,{childList:true,subtree:true});
- }
- const panel=document.getElementById('atlas-privacy-panel');if(panel)panel.hidden=choice!==null;
-}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
-window.addEventListener('storage',event=>{
- if(event.key!==KEY)return;
- choice=read();syncUI();hydrate(document);tileLayers.forEach(layer=>{if(typeof layer.redraw==='function')layer.redraw();});
- const panel=document.getElementById('atlas-privacy-panel');if(panel&&!choice)panel.hidden=false;
-});
-})();
-</script>
 <script>
 (function(global){
   'use strict';
@@ -926,7 +713,7 @@ window.addEventListener('storage',event=>{
       html += `<div class="bme-mapcard">`
         + `<div class="bme-mapcard-lbl">🗺&#xFE0E; Carte d'époque</div>`
         + `<a href="${m.url}" target="_blank" rel="noopener noreferrer" title="Ouvrir en grand">`
-        + AtlasPrivacy.imageHTML(m.url,'Carte historique : '+b.name,'','bme-mapcard-img')
+        + `<img class="bme-mapcard-img" src="${m.url}" alt="Carte historique : ${nm}" loading="lazy">`
         + `</a>`
         + (m.desc ? `<p class="bme-mapcard-desc">${_escape(m.desc)}</p>` : '')
         + `<p class="bme-mapcard-credit">${_escape(m.credit || '')}</p>`
@@ -47578,7 +47365,7 @@ fr:{
   intro:"Chaque fiche indique un niveau de certitude et cite au moins deux sources indépendantes lorsque disponibles (source primaire/contemporaine + étude moderne). Les localisations sont des points représentatifs.",
   s_search:"Recherche",search_ph:"Nom, lieu, conflit\u2026",
   s_period:"Période",s_periods:"Périodes historiques",
-  s_types:"Type d'événement",s_poi:"Lieux de mémoire",s_map:"Lire la carte",
+  s_types:"Familles d’événements",s_poi:"Lieux de mémoire",s_map:"Lire la carte",
   compare_title:"Comparer deux batailles",compare_button:"Comparer",compare_kicker:"Outil de lecture",compare_subtitle:"Sélectionnez deux événements pour confronter leurs données historiques.",compare_action:"Comparer cette bataille",compare_remove:"Retirer",compare_count:n=>`${n}/2 sélectionnée${n!==1?"s":""}`,compare_empty:"Sélectionnez deux batailles depuis la carte, les résultats ou une fiche.",compare_one:"Première bataille sélectionnée",compare_one_hint:"Choisissez une autre bataille pour lancer la comparaison.",compare_unknown:"Donnée non établie",compare_open:"Ouvrir la fiche complète",compare_close:"Fermer",compare_note:"Les valeurs affichées proviennent uniquement des données structurées disponibles dans l’atlas.",compare_date:"Date",compare_place:"Lieu",compare_conflict:"Conflit",compare_belligerents:"Belligérants",compare_commanders:"Commandants",compare_forces:"Forces en présence",compare_casualties:"Pertes",compare_outcome:"Résultat",compare_importance:"Importance historique",compare_duration:"Durée",
   deselect_all:"Désélectionner toutes les options",reselect_all:"Resélectionner toutes les options",
   poi_show_all:"Tout afficher",poi_hide_all:"Tout masquer",
@@ -47602,7 +47389,7 @@ fr:{
   help_search:"Tapez un nom de bataille, un lieu ou un conflit. La liste et la carte se mettent à jour en temps réel. Laissez vide pour tout afficher.",
   help_period:"Déplacez les deux curseurs pour n'afficher que les événements compris dans une tranche d'années. Les marqueurs hors intervalle sont masqués.",
   help_periods:"Cochez une ou plusieurs cases pour filtrer par époque. Les étiquettes en gras signalent les périodes actives. Utilisez le bouton ci-dessous pour tout activer ou désactiver d'un coup.",
-  help_types:"Filtrez par nature des combats : bataille rangée, siège, escarmouche, front de positions… Plusieurs types peuvent être actifs en même temps.",
+  help_types:"Huit grandes familles regroupent les variantes de types. Le libellé précis reste dans chaque fiche. Plusieurs familles peuvent être actives. Les nombres indiquent le total des fiches de chaque famille, toutes périodes confondues.",
   help_poi:"Sites visitables classés en 8 catégories — ⚔️ Champ de bataille · 🕊️ Mémorial · 🪦 Cimetière · 🏛️ Musée · 🏰 Fortification · 📜 Bâtiment historique · ⚠️ Lieu de répression · 📍 Point géographique. Cliquez un marqueur pour préparer votre visite.",
   help_map:"<strong>Marqueurs de bataille</strong>Couleur = époque. Survol = nom. Clic = fiche détaillée avec sources et mouvements.<br><br><strong>Flèches de mouvement</strong>Dans l'onglet Mouvements d'une fiche, chaque couleur représente une armée ou unité. Les petits cercles blancs sont des lieux-clés géoréférencés.<br><br><strong>Couches de fond</strong>OSM standard, topographie avec courbes de niveau, ou carte Ferraris 1777 (Belgique uniquement).",
   poi_types:{battlefield:"Champ de bataille",memorial:"Mémorial",cemetery:"Cimetière",museum:"Musée",fortification:"Fortification",historic:"Bâtiment historique",massacre:"Lieu de répression",geographic:"Point géographique"},
@@ -47615,7 +47402,7 @@ nl:{
   intro:"Elke fiche vermeldt een zekerheidsgraad en citeert ten minste twee onafhankelijke bronnen waar beschikbaar. De locaties zijn representatieve punten.",
   s_search:"Zoeken",search_ph:"Naam, locatie, conflict\u2026",
   s_period:"Tijdvak",s_periods:"Historische periodes",
-  s_types:"Type gebeurtenis",s_poi:"Gedenkplaatsen",s_map:"Kaartlegende",
+  s_types:"Gebeurtenisgroepen",s_poi:"Gedenkplaatsen",s_map:"Kaartlegende",
   compare_title:"Twee veldslagen vergelijken",compare_button:"Vergelijken",compare_kicker:"Leesinstrument",compare_subtitle:"Selecteer twee gebeurtenissen om hun historische gegevens te vergelijken.",compare_action:"Deze slag vergelijken",compare_remove:"Verwijderen",compare_count:n=>`${n}/2 geselecteerd`,compare_empty:"Selecteer twee veldslagen op de kaart, in de resultaten of in een fiche.",compare_one:"Eerste slag geselecteerd",compare_one_hint:"Kies nog een slag om de vergelijking te starten.",compare_unknown:"Donnée non établie",compare_open:"Volledige fiche openen",compare_close:"Sluiten",compare_note:"De weergegeven waarden komen uitsluitend uit de beschikbare gestructureerde atlasgegevens.",compare_date:"Datum",compare_place:"Plaats",compare_conflict:"Conflict",compare_belligerents:"Strijdende partijen",compare_commanders:"Commandanten",compare_forces:"Strijdkrachten",compare_casualties:"Verliezen",compare_outcome:"Resultaat",compare_importance:"Historisch belang",compare_duration:"Duur",
   deselect_all:"Alles deselecteren",reselect_all:"Alles selecteren",
   poi_show_all:"Alles tonen",poi_hide_all:"Alles verbergen",
@@ -47639,7 +47426,7 @@ nl:{
   help_search:"Typ een naam van een slag, een locatie of een conflict. De lijst en kaart worden direct bijgewerkt.",
   help_period:"Versleep de twee schuifregelaars om alleen evenementen in een tijdvak te tonen.",
   help_periods:"Vink één of meerdere vakjes aan om op tijdperk te filteren. Vetgedrukte labels zijn actief.",
-  help_types:"Filter op type gevecht: veldslag, belegering, schermutseling, loopgravenoorlog… Meerdere types tegelijk mogelijk.",
+  help_types:"Acht hoofdgroepen bundelen de verschillende gebeurtenistypes. Het precieze type blijft in elke fiche staan. Meerdere groepen kunnen tegelijk actief zijn. De aantallen omvatten alle periodes.",
   help_poi:"Bezoekaardige sites in 8 categorieën — ⚔️ Slagveld · 🕊️ Gedenkteken · 🪦 Begraafplaats · 🏛️ Museum · 🏰 Vesting · 📜 Historisch gebouw · ⚠️ Plek van vervolging · 📍 Geografisch punt.",
   help_map:"<strong>Slagveldmarkeringen</strong>Kleur = tijdperk. Hover = naam. Klik = detailfiche.<br><br><strong>Bewegingspijlen</strong>In het tabblad Bewegingen stelt elke kleur een leger voor. Kleine witte cirkels zijn georeferentie-sleutellocaties.<br><br><strong>Achtergrondlagen</strong>OSM standaard, topografie, of Ferraris-kaart 1777 (alleen België).",
   poi_types:{battlefield:"Slagveld",memorial:"Gedenkteken",cemetery:"Begraafplaats",museum:"Museum",fortification:"Vesting",historic:"Historisch gebouw",massacre:"Plek van vervolging",geographic:"Geografisch punt"},
@@ -47652,7 +47439,7 @@ de:{
   intro:"Jede Karte gibt einen Sicherheitsgrad an und zitiert nach Möglichkeit mindestens zwei unabhängige Quellen. Die Standorte sind repräsentative Punkte.",
   s_search:"Suche",search_ph:"Name, Ort, Konflikt\u2026",
   s_period:"Zeitraum",s_periods:"Historische Epochen",
-  s_types:"Ereignistyp",s_poi:"Gedenkstätten",s_map:"Karte lesen",
+  s_types:"Ereignisgruppen",s_poi:"Gedenkstätten",s_map:"Karte lesen",
   compare_title:"Zwei Schlachten vergleichen",compare_button:"Vergleichen",compare_kicker:"Lesehilfe",compare_subtitle:"Wählen Sie zwei Ereignisse, um ihre historischen Daten zu vergleichen.",compare_action:"Diese Schlacht vergleichen",compare_remove:"Entfernen",compare_count:n=>`${n}/2 ausgewählt`,compare_empty:"Wählen Sie zwei Schlachten auf der Karte, in den Ergebnissen oder in einer Karte aus.",compare_one:"Erste Schlacht ausgewählt",compare_one_hint:"Wählen Sie eine weitere Schlacht, um den Vergleich zu starten.",compare_unknown:"Donnée non établie",compare_open:"Vollständige Karte öffnen",compare_close:"Schließen",compare_note:"Die angezeigten Werte stammen ausschließlich aus den verfügbaren strukturierten Atlasdaten.",compare_date:"Datum",compare_place:"Ort",compare_conflict:"Konflikt",compare_belligerents:"Kriegsparteien",compare_commanders:"Befehlshaber",compare_forces:"Streitkräfte",compare_casualties:"Verluste",compare_outcome:"Ergebnis",compare_importance:"Historische Bedeutung",compare_duration:"Dauer",
   deselect_all:"Alle abwählen",reselect_all:"Alle auswählen",
   poi_show_all:"Alle anzeigen",poi_hide_all:"Alle ausblenden",
@@ -47676,7 +47463,7 @@ de:{
   help_search:"Namen einer Schlacht, eines Orts oder Konflikts eingeben. Liste und Karte aktualisieren sich sofort.",
   help_period:"Schieberegler anpassen, um nur Ereignisse in einem Jahresbereich anzuzeigen.",
   help_periods:"Ein oder mehrere Kästchen ankreuzen, um nach Epoche zu filtern. Fettgedruckte Labels sind aktiv.",
-  help_types:"Nach Kampftyp filtern: Feldschlacht, Belagerung, Scharmützel, Stellungskrieg… Mehrere Typen gleichzeitig möglich.",
+  help_types:"Acht Hauptgruppen bündeln die verschiedenen Ereignistypen. Die genaue Bezeichnung bleibt in jeder Detailkarte erhalten. Mehrere Gruppen können aktiv sein. Die Zahlen beziehen sich auf alle Epochen.",
   help_poi:"Besuchenswerte Stätten in 8 Kategorien — ⚔️ Schlachtfeld · 🕊️ Gedenkstätte · 🪦 Friedhof · 🏛️ Museum · 🏰 Festung · 📜 Historisches Gebäude · ⚠️ Ort der Verfolgung · 📍 Geografischer Punkt.",
   help_map:"<strong>Schlachtmarkierungen</strong>Farbe = Epoche. Hover = Name. Klick = Detailkarte.<br><br><strong>Bewegungspfeile</strong>Im Reiter Bewegungen steht jede Farbe für eine Armee. Kleine weiße Kreise sind georeferenzierte Schlüsselorte.<br><br><strong>Hintergrundebenen</strong>OSM Standard, Topographie, oder Ferraris-Karte 1777 (nur Belgien).",
   poi_types:{battlefield:"Schlachtfeld",memorial:"Gedenkstätte",cemetery:"Friedhof",museum:"Museum",fortification:"Festung",historic:"Historisches Gebäude",massacre:"Ort der Verfolgung",geographic:"Geografischer Punkt"},
@@ -47689,7 +47476,7 @@ en:{
   intro:"Each entry indicates a confidence level and cites at least two independent sources where available. Locations are representative points.",
   s_search:"Search",search_ph:"Name, place, conflict\u2026",
   s_period:"Time period",s_periods:"Historical periods",
-  s_types:"Event type",s_poi:"Memorial sites",s_map:"Map legend",
+  s_types:"Event families",s_poi:"Memorial sites",s_map:"Map legend",
   compare_title:"Compare two battles",compare_button:"Compare",compare_kicker:"Reading tool",compare_subtitle:"Select two events to compare their historical data.",compare_action:"Compare this battle",compare_remove:"Remove",compare_count:n=>`${n}/2 selected`,compare_empty:"Select two battles from the map, results or a battle sheet.",compare_one:"First battle selected",compare_one_hint:"Choose another battle to start the comparison.",compare_unknown:"Donnée non établie",compare_open:"Open full battle sheet",compare_close:"Close",compare_note:"Displayed values come only from structured data currently available in the atlas.",compare_date:"Date",compare_place:"Place",compare_conflict:"Conflict",compare_belligerents:"Belligerents",compare_commanders:"Commanders",compare_forces:"Forces involved",compare_casualties:"Casualties",compare_outcome:"Outcome",compare_importance:"Historical importance",compare_duration:"Duration",
   deselect_all:"Deselect all",reselect_all:"Select all",
   poi_show_all:"Show all",poi_hide_all:"Hide all",
@@ -47713,7 +47500,7 @@ en:{
   help_search:"Type a battle name, location or conflict. The list and map update in real time.",
   help_period:"Drag the two sliders to display only events within a specific year range.",
   help_periods:"Check one or more boxes to filter by period. Bold labels are active. Use the button to select or deselect all.",
-  help_types:"Filter by combat type: pitched battle, siege, skirmish, trench warfare… Multiple types can be active simultaneously.",
+  help_types:"Eight broad families group the detailed event types. Each sheet retains its precise label. Multiple families can be active. Counts include all periods.",
   help_poi:"Visitable sites in 8 categories — ⚔️ Battlefield · 🕊️ Memorial · 🪦 Cemetery · 🏛️ Museum · 🏰 Fortification · 📜 Historic building · ⚠️ Site of persecution · 📍 Geographic point.",
   help_map:"<strong>Battle markers</strong>Colour = period. Hover = name. Click = detailed sheet with sources and movements.<br><br><strong>Movement arrows</strong>In the Movements tab, each colour represents an army or unit. Small white circles are georeferenced key locations.<br><br><strong>Base layers</strong>Standard OSM, topography with contour lines, or Ferraris map of 1777 (Belgium only).",
   poi_types:{battlefield:"Battlefield",memorial:"Memorial",cemetery:"Cemetery",museum:"Museum",fortification:"Fortification",historic:"Historic building",massacre:"Site of persecution",geographic:"Geographic point"},
@@ -47943,8 +47730,34 @@ if(window.ResizeObserver){
   new ResizeObserver(syncMapLayout).observe(map.getContainer());
 }
 window.addEventListener('orientationchange',()=>window.setTimeout(syncMapLayout,150));
-const periods=[...new Set(battles.map(x=>x.period))],types=[...new Set(battles.map(x=>x.type))];
-function boxes(target,values,prefix){const lbl=prefix==='period'?tPeriod:v=>v;document.getElementById(target).innerHTML=values.map((v)=>`<label><input type="checkbox" class="${prefix}" value="${v}" checked> ${lbl(v)}</label>`).join('')};boxes('periods',periods,'period');boxes('types',types,'type');
+/* Familles de filtre : le champ type détaillé de chaque fiche est conservé. */
+const EVENT_TYPE_FAMILIES = ['battle','siege','raid','naval','positions','operation','air','standoff'];
+const EVENT_TYPE_LABELS = {
+ fr:{battle:'Batailles et combats',siege:'Sièges et blocus',raid:'Raids, embuscades et escarmouches',naval:'Actions navales et amphibies',positions:'Guerre de positions',operation:'Campagnes et opérations',air:'Opérations aériennes',standoff:'Face-à-face armés'},
+ nl:{battle:'Veldslagen en gevechten',siege:'Belegeringen en blokkades',raid:'Raids, hinderlagen en schermutselingen',naval:'Marine- en amfibische acties',positions:'Stellingoorlog',operation:'Veldtochten en operaties',air:'Luchtoperaties',standoff:'Gewapende confrontaties'},
+ de:{battle:'Schlachten und Gefechte',siege:'Belagerungen und Blockaden',raid:'Überfälle, Hinterhalte und Scharmützel',naval:'See- und amphibische Operationen',positions:'Stellungskrieg',operation:'Feldzüge und Operationen',air:'Luftoperationen',standoff:'Bewaffnete Gegenüberstellungen'},
+ en:{battle:'Battles and engagements',siege:'Sieges and blockades',raid:'Raids, ambushes and skirmishes',naval:'Naval and amphibious actions',positions:'Positional warfare',operation:'Campaigns and operations',air:'Air operations',standoff:'Armed stand-offs'}
+};
+function eventTypeFamily(detail){
+ const value=String(detail||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'").toLowerCase().trim();
+ if(/face[- ]a[- ]face/.test(value))return 'standoff';
+ if(/aerien/.test(value))return 'air';
+ if(/amphib|naval|fluvial/.test(value))return 'naval';
+ if(/siege|blocus/.test(value)&&!/approche de siege/.test(value))return 'siege';
+ if(/raid|embuscade|escarmouche|par surprise/.test(value))return 'raid';
+ if(/tranchees|guerre de positions|guerre des mines|positionnelle|bataille de positions|bataille de lignes fortifiees|front et/.test(value))return 'positions';
+ if(/^(campagne|operation|offensive|contre-offensive|franchissement|occupation)/.test(value))return 'operation';
+ return 'battle';
+}
+function tEventTypeFamily(key){
+ return (EVENT_TYPE_LABELS[currentLang]||EVENT_TYPE_LABELS.fr)[key]||EVENT_TYPE_LABELS.fr[key]||key;
+}
+const eventTypeFamilyCounts=battles.reduce((counts,battle)=>{
+ const family=eventTypeFamily(battle.type);counts[family]=(counts[family]||0)+1;return counts;
+},{});
+
+const periods=[...new Set(battles.map(x=>x.period))],types=EVENT_TYPE_FAMILIES.filter(key=>eventTypeFamilyCounts[key]);
+function boxes(target,values,prefix){const lbl=prefix==='period'?tPeriod:prefix==='type'?key=>tEventTypeFamily(key)+' ('+eventTypeFamilyCounts[key]+')':v=>v;document.getElementById(target).innerHTML=values.map((v)=>`<label><input type="checkbox" class="${prefix}" value="${v}" checked> ${lbl(v)}</label>`).join('')};boxes('periods',periods,'period');boxes('types',types,'type');
 /* État initial : seule la période "Révolution belge" est sélectionnée */
 document.querySelectorAll('input.period').forEach(cb=>{ cb.checked = cb.value === 'Révolution belge'; });
 const clearFiltersBtn = document.getElementById('clearFilters');
@@ -48166,7 +47979,7 @@ if(comparePanel) comparePanel.addEventListener('keydown',event=>{
   if(event.key==='Escape') closeComparePanel();
 });
 function popupHtml(x){const srcs=x.sources.map(s=>`<li><a href="${s.u}" target="_blank" rel="noopener">${esc(s.a)}</a> — ${esc(s.t)} <span class="srctype">(${esc(s.type)})</span></li>`).join('');
-const img=x.image?AtlasPrivacy.imageHTML(x.image,'Iconographie : '+x.name,x.credit||t('img_credit_default'),'popup-img'):'';
+const img=x.image?`<img class="popup-img" src="${x.image}" alt="Iconographie : ${esc(x.name)}" loading="lazy"><div class="img-credit">${x.credit?esc(x.credit):t('img_credit_default')}</div>`:'';
 const infoPane=`${img}<div class="popup-meta">${x.year} · ${esc(x.period)}<br>${esc(x.place)}</div><div class="popup-text"><b>${esc(x.type)}</b><br>${esc(x.text)}<br><br><b>${t('popup_outcome')} :</b> ${esc(x.outcome)}<span class="certainty ${certClass(x.certainty)}">${certLabel(x.certainty)}</span></div><div class="compare-popup-action">${compareBattleActionButton(x)}</div><div class="sources"><b>${tFn('popup_sources',x.sources.length)}</b><ul>${srcs}</ul></div>`;
 const hasMoves=x.movements&&x.movements.length;
 const precise=x.keypoints&&x.keypoints.length;const kpList=precise?`<div class="moves-legend"><b>${t('keypoints_label')}</b> ${x.keypoints.map(kp=>esc(kp.name)).join(' · ')}</div>`:'';const hintText=precise?t('hint_precise'):t('hint_approx');const legend=hasMoves?`<div class="moves-legend">${x.movements.map(mv=>`<div><span class="moves-swatch" style="background:${mv.color}"></span>${esc(mv.label)}</div>`).join('')}</div>${kpList}<div class="moves-hint">${hintText}</div>`:`<div class="moves-empty">${t('no_moves')}</div>`;
@@ -48220,7 +48033,7 @@ function renderSearchResults(battleData,q){
 function update(){
   const q=normalizeSearchText(search.value.trim());
   const ps=active('period'),ts=active('type');
-  const data=battles.filter(x=>ps.includes(x.period)&&ts.includes(x.type)&&normalizeSearchText(`${x.name} ${x.place} ${x.conflict}`).includes(q));
+  const data=battles.filter(x=>ps.includes(x.period)&&ts.includes(eventTypeFamily(x.type))&&normalizeSearchText(`${x.name} ${x.place} ${x.conflict}`).includes(q));
   layer.clearLayers();
   markerById={};
 
